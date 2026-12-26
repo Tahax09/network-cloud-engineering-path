@@ -145,5 +145,6 @@ The pods came back because you deleted the pods, not the declaration. Delete the
 ---
 
 ## Linked Pages
+- [[KCNA02 - Cloud Native Components]] — next lesson
 - [[cloud-native]] — quick reference · [[kcna]] — course progress
 - [[cloud-fundamentals]] · [[L08 - Modern Networks]] · [[k3s-lab]]

@@ -240,6 +240,7 @@ Entry-level Kubernetes course (Pearson, Sander van Vugt), tied to the k3s lab.
 | ID | Lesson | Key topics |
 |----|--------|-----------|
 | [KCNA01](wiki/lessons/kcna/KCNA01%20-%20Cloud%20Native%20Architecture.md) | Cloud Native Architecture | Containers, declarative API, microservices, service mesh, serverless, reconciliation |
+| [KCNA02](wiki/lessons/kcna/KCNA02%20-%20Cloud%20Native%20Components.md) | Cloud Native Components | Decoupling, ConfigMaps and Secrets, immutable infrastructure, DevOps vs GitOps, ARM64 vs amd64 images |
 
 Progress: [wiki/certs/kcna.md](wiki/certs/kcna.md)
 

@@ -22,6 +22,12 @@ updated: 2026-12-26
 | Serverless | Provider runs the servers | For event-driven or spiky work |
 | Multi-tenancy | Teams share a platform safely | When clusters are shared |
 
+## Decoupling
+Keep anything site-specific out of the image: settings in a **ConfigMap**, passwords in a **Secret**, data in a **persistent volume**, other services by **DNS name**. Then one image runs everywhere.
+
+## DevOps vs GitOps
+DevOps is a way of working. GitOps is one deployment method: Git holds the desired state, and an agent (Argo CD, Flux) **pulls** it into the cluster and corrects drift.
+
 ## See it in a cluster
 ```bash
 kubectl get deployment web -o jsonpath='{.spec.replicas} wanted, {.status.readyReplicas} ready{"\n"}'
@@ -34,8 +40,10 @@ kubectl apply -f web.yaml       # declare the desired state
 - **Cloud native ≠ public cloud.** Private and hybrid count too.
 - **Serverless ≠ no servers.** You just don't manage them.
 - **Service ≠ service mesh.** A Service gives a stable address and spreads connections. A mesh adds security, retries and visibility.
+- **Immutable ≠ scalable.** Immutable means replaced, not modified. It makes scaling easier, but it isn't the same thing.
+- **Portable ≠ any CPU.** An amd64 image fails on an ARM64 node with `exec format error`. Build multi-arch images.
 - **Containers ≠ microservices.** A monolith can run in a container.
 
 ## Linked Lessons
-- [[KCNA01 - Cloud Native Architecture]]
+- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]]
 - [[L03 - Network Virtualization & Cloud Technologies]] · [[L08 - Modern Networks]]

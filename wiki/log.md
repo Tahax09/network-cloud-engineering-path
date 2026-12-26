@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA02 — Cloud Native Components
+Created lessons/kcna/KCNA02; extended concepts/cloud-native.md with decoupling and GitOps. Lecture clarifications: "immutable" means replaced rather than modified (the lecture describes scalability); containers still depend on the host kernel and CPU type; GitOps pulls rather than pushes.
+
 ## [2026-12-26] ingest | KCNA01 — Cloud Native Architecture
 Started the KCNA course (Pearson, Sander van Vugt) at Module 2; Module 1 (intro and exam overviews) left out by choice. Created lessons/kcna/KCNA01, concepts/cloud-native.md and certs/kcna.md. Lecture clarifications: serverless is one option, not a requirement; a Kubernetes Service already does basic routing and a mesh is optional. Definition checked against CNCF v1.1.
 

@@ -121,6 +121,7 @@
 | ID | Title | Module | Date | Status |
 |----|-------|--------|------|--------|
 | [KCNA01](lessons/kcna/KCNA01%20-%20Cloud%20Native%20Architecture.md) | Cloud Native Architecture | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete |
+| [KCNA02](lessons/kcna/KCNA02%20-%20Cloud%20Native%20Components.md) | Cloud Native Components | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete |
 
 ## Concepts
 
@@ -146,7 +147,7 @@
 | [azure-service-reference](concepts/azure-service-reference.md) | Per-service table: what it does, when to use, pros and cons (compute, networking, storage, DB, identity, governance) | Reference |
 | [azure-scenario-framework](concepts/azure-scenario-framework.md) | 9-step method, decision tree, service-picking rules, Azure vs AWS differences, best practices, common mistakes | AZS01 |
 | [wireshark](concepts/wireshark.md) | Capture points (endpoint/SPAN/TAP/cloud), ring buffers, time formats, RTT vs server time, filters, tshark | WS00–WS10 |
-| [cloud-native](concepts/cloud-native.md) | CNCF definition, building blocks, declarative vs imperative, common mix-ups | KCNA01 |
+| [cloud-native](concepts/cloud-native.md) | CNCF definition, building blocks, declarative vs imperative, decoupling, GitOps, common mix-ups | KCNA01, KCNA02 |
 
 ## Certifications
 

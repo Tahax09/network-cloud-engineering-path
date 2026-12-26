@@ -123,6 +123,7 @@
 | ID | Title | Module | Date | Status | Quiz |
 |----|-------|--------|------|--------|------|
 | KCNA01 | Cloud Native Architecture | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
+| KCNA02 | Cloud Native Components | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 
 ## AWS Cloud Practitioner
 
