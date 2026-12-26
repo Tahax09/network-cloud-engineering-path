@@ -1,7 +1,7 @@
 ---
 title: Course Catalog (Coursera via Recoded)
 type: cert-catalog
-updated: 2026-10-16
+updated: 2026-12-26
 tags: [catalog, roadmap, coursera, cisco, ccna, aws, azure, kubernetes, cka, cks, kcna, docker, ai]
 ---
 
@@ -17,8 +17,9 @@ Every Coursera program on the study list, accessed through the **Recoded** organ
 | Program | Provider | Exam | Status | Wiki |
 |---------|----------|------|--------|------|
 | CompTIA Network+ N10-009 | — | N10-009 | Course complete, exam prep | [network-plus](network-plus.md) |
-| Networking in Google Cloud (6 courses) | Google Cloud | — (specialization) | Course 4 in progress | [gcp-networking](gcp-networking.md) |
+| Networking in Google Cloud (6 courses) | Google Cloud | — (specialization) | ✅ Complete (2026-10-22) | [gcp-networking](gcp-networking.md) |
 | Wireshark 101: Packet Analysis Essentials | — | — | In progress | [wireshark-101](wireshark-101.md) |
+| Kubernetes and Cloud Native Associate | Pearson | KCNA | In progress | [kcna](kcna.md) |
 
 ---
 
@@ -56,7 +57,7 @@ Every Coursera program on the study list, accessed through the **Recoded** organ
 | Program | Type | Provider | Courses | Prepares for | Track ID | Status |
 |---------|------|----------|---------|--------------|----------|--------|
 | [Docker and Kubernetes Masterclass: From Beginner to Advanced](https://www.coursera.org/organizations/recoded/specializations/packt-docker-and-kubernetes-masterclass-from-beginner-to-advanced) | Specialization | Packt | 4 | Hands-on foundation for KCNA/CKA | `docker-k8s` | Not Started |
-| [Kubernetes and Cloud Native Associate](https://www.coursera.org/organizations/recoded/learn/pearson-kubernetes-and-cloud-native-associate-kcna-complete-course) | Course | Pearson | 1 | **KCNA** | `kcna` | Not Started |
+| [Kubernetes and Cloud Native Associate](https://www.coursera.org/organizations/recoded/learn/pearson-kubernetes-and-cloud-native-associate-kcna-complete-course) | Course | Pearson | 1 | **KCNA** | `kcna` | In Progress ([kcna](kcna.md)) |
 | [Certified Kubernetes Administrator (CKA)](https://www.coursera.org/organizations/recoded/specializations/certified-kubernetes-administrator) | Specialization | Pearson | 6 | **CKA** | `cka` | Not Started |
 | [Certified Kubernetes Security Specialist (CKS)](https://www.coursera.org/organizations/recoded/specializations/pearson-certified-kubernetes-security-specialist-cks) | Specialization | Pearson | 8 | **CKS** (needs an active CKA) | `cks` | Not Started |
 
@@ -69,14 +70,14 @@ Every Coursera program on the study list, accessed through the **Recoded** organ
 
 ## Where they fit in the roadmap
 ```
-Now       Network+ (exam prep) · Wireshark 101 · Networking in Google Cloud (Course 4)
-Next      Docker & Kubernetes Masterclass ─▶ KCNA ─▶ CKA ─▶ CKS
+Now       Network+ (exam prep) · Wireshark 101 · KCNA
+Next      Docker & Kubernetes Masterclass ─▶ CKA ─▶ CKS
 Cloud     AZ-900 ─▶ AZ-104 ─▶ AZ-500          AWS Cloud Practitioner Essentials / AWS Fundamentals ─▶ CCP ─▶ AWS Solutions Architect (SAA)
 Cisco     Network Fundamentals ─▶ CCNA 200-301 ─▶ Wireless Foundations · Network Automation · SD-WAN
 Security  Cybersecurity Operations Fundamentals (CyberOps 200-201)
 Anytime   Google AI Professional Certificate
 ```
-- **Kubernetes** follows the order you already chose (KCNA, then CKA). The Masterclass goes first as hands-on practice, which fits your k3s lab.
+- **Kubernetes** follows the order you already chose (KCNA, then CKA). KCNA started first (2026-12-26); the Masterclass is hands-on practice before CKA, which fits your k3s lab.
 - **Azure:** AZ-104 is the usual step before AZ-500 (it's no longer a formal prerequisite, but most AZ-500 content assumes it). AZ-900 is optional if you go straight to AZ-104.
 - **Cisco:** Network+ already covers most of Network Fundamentals, so expect to move through it fast. CCNA builds directly on your Network+ lessons (L01–L25).
 - **CKS** requires an active CKA before you can sit the exam.

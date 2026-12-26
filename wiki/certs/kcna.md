@@ -1,0 +1,42 @@
+---
+course: Kubernetes and Cloud Native Associate (KCNA) Complete Video Course
+track: kcna
+provider: Pearson (instructor Sander van Vugt)
+status: In Progress
+started: 2026-12-26
+target_exam_date: TBD
+---
+
+# Kubernetes and Cloud Native Associate (KCNA)
+
+Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/learn/pearson-kubernetes-and-cloud-native-associate-kcna-complete-course)
+
+**Exam:** 60 multiple-choice questions, 90 minutes, 75% to pass, $250 with one retake, valid 2 years. Checked 2026-12-26 on the [exam page](https://training.linuxfoundation.org/certification/kubernetes-cloud-native-associate/) and [exam instructions](https://docs.linuxfoundation.org/tc-docs/certification/important-instructions-mc).
+
+## Domains
+| Domain | Weight | Course modules | Lessons done |
+|--------|--------|----------------|--------------|
+| Kubernetes Fundamentals | 44% | 3, 4 | — |
+| Container Orchestration | 28% | 3, 4 | — |
+| Cloud Native Application Delivery | 16% | 5 | — |
+| Cloud Native Architecture | 12% | 2, 5 | KCNA01 |
+
+## Lessons
+
+### Module 2 - Cloud Native Technologies and Solutions
+| ID | Title | Status |
+|----|-------|--------|
+| [[KCNA01 - Cloud Native Architecture]] | Building blocks, declarative vs imperative | ✅ Complete |
+
+Next in this module: Cloud Native Components, Serverless Computing, Scalability, Microservices, The 12-Factor App, Standards, The Role of the CNCF, Job Roles, then the quiz.
+
+### Later modules
+3 Using Containers · 4 Using Kubernetes · 5 Running Applications in Cloud Native
+
+Module 1 (course intro and exam overviews) isn't in the wiki, by choice.
+
+## Weak Areas to Revisit
+*(none flagged yet)*
+
+## Linked Pages
+- [[cloud-native]] · [[course-catalog]] · [[k3s-lab]]

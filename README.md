@@ -13,6 +13,7 @@ An Obsidian knowledge base for self-study in **networking, cloud, and infrastruc
 - [CompTIA Network+ N10-009](#comptia-network-n10-009)
 - [Google Cloud Networking](#google-cloud-networking)
 - [Wireshark 101](#wireshark-101-packet-analysis-essentials)
+- [KCNA](#kubernetes-and-cloud-native-associate-kcna)
 - [Scenario Walkthroughs & Practice Labs](#scenario-walkthroughs--practice-labs)
 - [Quizzes & Practice Exams](#quizzes--practice-exams)
 - [Concept Reference](#concept-reference)
@@ -34,7 +35,8 @@ An Obsidian knowledge base for self-study in **networking, cloud, and infrastruc
 │   └── transcripts/
 │       ├── network-plus/         # Lxx_Topic.txt
 │       ├── gcp/                  # GCPxx_Topic.txt
-│       └── wireshark/            # WSxx_Topic.txt
+│       ├── wireshark/            # WSxx_Topic.txt
+│       └── kcna/                 # KCNAxx_Topic.txt
 └── wiki/
     ├── index.md                  # Full catalog of every page
     ├── overview.md               # Goals, roadmap, current status
@@ -42,7 +44,8 @@ An Obsidian knowledge base for self-study in **networking, cloud, and infrastruc
     ├── lessons/
     │   ├── network-plus/         # "Lxx - Title.md"
     │   ├── gcp/                  # "GCPxx - Title.md"
-    │   └── wireshark/            # "WSxx - Title.md"
+    │   ├── wireshark/            # "WSxx - Title.md"
+    │   └── kcna/                 # "KCNAxx - Title.md"
     ├── concepts/                 # Cross-lesson reference pages
     ├── certs/                    # Per-certification progress, exam traps, weak areas
     ├── quizzes/                  # One folder per course
@@ -230,6 +233,18 @@ Progress: [wiki/certs/wireshark-101.md](wiki/certs/wireshark-101.md)
 
 ---
 
+## Kubernetes and Cloud Native Associate (KCNA)
+
+Entry-level Kubernetes course (Pearson, Sander van Vugt), tied to the k3s lab.
+
+| ID | Lesson | Key topics |
+|----|--------|-----------|
+| [KCNA01](wiki/lessons/kcna/KCNA01%20-%20Cloud%20Native%20Architecture.md) | Cloud Native Architecture | Containers, declarative API, microservices, service mesh, serverless, reconciliation |
+
+Progress: [wiki/certs/kcna.md](wiki/certs/kcna.md)
+
+---
+
 ## Scenario Walkthroughs & Practice Labs
 
 Step-by-step explanations of every course scenario (context → architecture diagram → diagnosis workflow → commands → why → verify), plus original practice labs with hidden solutions. Diagrams are Mermaid (render in Obsidian and GitHub).
@@ -347,8 +362,8 @@ Graded quizzes are saved with an answer key and reasoning. Missed questions are 
 
 ```
 Now      CompTIA Network+ N10-009 ── course complete, exam prep (PE01)
-Parallel Wireshark 101 (in progress)  +  Networking in Google Cloud (courses 2–6)
-Next     Docker & Kubernetes Masterclass ─▶ KCNA ─▶ CKA ─▶ AZ-500 ─▶ KCSA ─▶ CKS   (PCA anywhere after CKA)
+Parallel Wireshark 101 (in progress)  +  KCNA (in progress)
+Next     Docker & Kubernetes Masterclass ─▶ CKA ─▶ AZ-500 ─▶ KCSA ─▶ CKS   (PCA anywhere after CKA)
 Azure    AZ-900 ─▶ AZ-104 ─▶ AZ-500
 AWS      Cloud Practitioner Essentials / AWS Fundamentals ─▶ CCP ─▶ AWS Cloud Solutions Architect (SAA)
 Cisco    Network Fundamentals ─▶ CCNA 200-301 ─▶ Wireless Foundations · Network Automation · SD-WAN
@@ -361,7 +376,7 @@ Anytime  Google AI Professional Certificate
 | CompTIA Network+ N10-009 | Course complete, exam prep |
 | Google Cloud Networking (6-course program) | ✅ Complete |
 | Wireshark 101: Packet Analysis Essentials (course) | In progress |
-| Kubernetes and Cloud Native Associate (KCNA) | Next |
+| Kubernetes and Cloud Native Associate (KCNA) | In progress |
 | Certified Kubernetes Administrator (CKA) | Planned |
 | Microsoft Azure Security Engineer (AZ-500) | Planned |
 | Kubernetes and Cloud Native Security Associate (KCSA) | Planned |

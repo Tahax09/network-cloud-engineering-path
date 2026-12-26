@@ -18,7 +18,8 @@ Networking + Cloud/
     ├── lessons/                     ← lessons organized by course
     │   ├── network-plus/            ← "Lxx - Title.md" (CompTIA Network+)
     │   ├── gcp/                     ← "GCPxx - Title.md" (Google Cloud Networking)
-    │   └── wireshark/               ← "WSxx - Title.md" (Wireshark 101; lab PCAPs in raw/assets/wireshark-101/)
+    │   ├── wireshark/               ← "WSxx - Title.md" (Wireshark 101; lab PCAPs in raw/assets/wireshark-101/)
+    │   └── kcna/                    ← "KCNAxx - Title.md" (Kubernetes and Cloud Native Associate)
     ├── concepts/                    ← technology and concept reference pages
     ├── certs/                       ← per-certification tracking and progress
     ├── quizzes/                     ← one subfolder per course — never mix
@@ -108,7 +109,7 @@ Say: "lint the wiki". LLM checks: contradictions between pages, orphan pages, mi
 | Microsoft Azure Fundamentals AZ-900 | `az-900` | Not Started | TBD |
 | Microsoft Azure Administrator AZ-104 | `az-104` | Not Started | TBD |
 | Docker and Kubernetes Masterclass | `docker-k8s` | Not Started | TBD |
-| Kubernetes and Cloud Native Associate (KCNA) | `kcna` | Not Started | TBD |
+| Kubernetes and Cloud Native Associate (KCNA) | `kcna` | In Progress | TBD |
 | Certified Kubernetes Administrator (CKA) | `cka` | Not Started | TBD |
 | Certified Kubernetes Security Specialist (CKS) | `cks` | Not Started | TBD |
 | Google AI Professional Certificate | `google-ai` | Not Started | TBD |

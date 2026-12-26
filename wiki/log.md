@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA01 — Cloud Native Architecture
+Started the KCNA course (Pearson, Sander van Vugt) at Module 2; Module 1 (intro and exam overviews) left out by choice. Created lessons/kcna/KCNA01, concepts/cloud-native.md and certs/kcna.md. Lecture clarifications: serverless is one option, not a requirement; a Kubernetes Service already does basic routing and a mesh is optional. Definition checked against CNCF v1.1.
+
 ## [2026-11-12] ingest | WS14–WS16, WQ02 — TCP header, UDP, Lab 1
 Module 3 name confirmed (How to Interpret Network Traffic). Lab 1 answers verified with tshark/capinfos. WQ02 saved without key (not graded).
 

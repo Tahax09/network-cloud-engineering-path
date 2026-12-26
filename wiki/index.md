@@ -116,6 +116,12 @@
 | [WS15](lessons/wireshark/WS15%20-%20UDP-based%20Applications.md) | - UDP-based Applications | Lab 1-IntrotoWireshark.pcapng | 2026-11-12 | Complete |
 | [WS16](lessons/wireshark/WS16%20-%20Lab%201%20-%20Intro%20to%20Wireshark.md) | - Lab 1: Intro to Wireshark | Lab 1-IntrotoWireshark.pcapng | 2026-11-12 | Complete |
 
+## Lessons — Kubernetes and Cloud Native Associate (KCNA)
+
+| ID | Title | Module | Date | Status |
+|----|-------|--------|------|--------|
+| [KCNA01](lessons/kcna/KCNA01%20-%20Cloud%20Native%20Architecture.md) | Cloud Native Architecture | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete |
+
 ## Concepts
 
 | Page | Topics | Linked Lessons |
@@ -140,6 +146,7 @@
 | [azure-service-reference](concepts/azure-service-reference.md) | Per-service table: what it does, when to use, pros and cons (compute, networking, storage, DB, identity, governance) | Reference |
 | [azure-scenario-framework](concepts/azure-scenario-framework.md) | 9-step method, decision tree, service-picking rules, Azure vs AWS differences, best practices, common mistakes | AZS01 |
 | [wireshark](concepts/wireshark.md) | Capture points (endpoint/SPAN/TAP/cloud), ring buffers, time formats, RTT vs server time, filters, tshark | WS00–WS10 |
+| [cloud-native](concepts/cloud-native.md) | CNCF definition, building blocks, declarative vs imperative, common mix-ups | KCNA01 |
 
 ## Certifications
 
@@ -151,6 +158,7 @@
 | [az-900](certs/az-900.md) | Microsoft Azure Fundamentals AZ-900 | In Progress |
 | [gcp-networking](certs/gcp-networking.md) | Google Cloud Networking Specialization | ✅ Complete (Courses 2–6 in wiki) |
 | [wireshark-101](certs/wireshark-101.md) | Wireshark 101: Packet Analysis Essentials (course) | In Progress |
+| [kcna](certs/kcna.md) | Kubernetes and Cloud Native Associate (KCNA) | In Progress |
 | [course-catalog](certs/course-catalog.md) | All Coursera programs (Cisco CCNA/CyberOps/Automation/Wireless/SD-WAN, AWS, Azure AZ-900/104, KCNA/CKA/CKS, Docker & K8s, Google AI) with exam mapping | Catalog |
 
 ## Quizzes

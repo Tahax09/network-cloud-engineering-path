@@ -19,7 +19,9 @@ Planned programs (Cisco, Azure, Kubernetes, AI), with links and roadmap order: [
 
 **Wireshark 101** — Module 1 *Introduction to Wireshark* complete (WS00–WS04 + WQ01); Modules 1–2 complete: *Introduction to Wireshark* (WS00–WS04 + WQ01) and *The Wireshark Interface* (WS05–WS10).
 
-Lessons completed: L01–L25 (Network+), GCP01–GCP60 (GCP), WS00–WS10 (Wireshark)
+**KCNA** — started 2026-12-26 at Module 2, *Cloud Native Technologies and Solutions* (KCNA01). Progress: [[kcna]].
+
+Lessons completed: L01–L25 (Network+), GCP01–GCP60 (GCP), WS00–WS16 (Wireshark), KCNA01 (KCNA)
 
 ## Roadmap
 
@@ -57,6 +59,7 @@ Phase 4 — GCP & Multi-Cloud
 
 Phase 5 — Kubernetes & DevOps (Ongoing)
   ├── k3s lab (already running)
+  ├── KCNA course (in progress)
   ├── Helm, operators, CRDs
   ├── Service mesh (Istio, Linkerd)
   └── CI/CD pipelines

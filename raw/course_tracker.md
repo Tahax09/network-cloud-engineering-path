@@ -118,6 +118,12 @@
 | WS15 | - UDP-based Applications | Lab 1-IntrotoWireshark.pcapng | 2026-11-12 | Complete | Pending |
 | WS16 | - Lab 1: Intro to Wireshark | Lab 1-IntrotoWireshark.pcapng | 2026-11-12 | Complete | Pending |
 
+## Kubernetes and Cloud Native Associate (KCNA)
+
+| ID | Title | Module | Date | Status | Quiz |
+|----|-------|--------|------|--------|------|
+| KCNA01 | Cloud Native Architecture | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
+
 ## AWS Cloud Practitioner
 
 | ID | Title | Domain | Date | Status |
