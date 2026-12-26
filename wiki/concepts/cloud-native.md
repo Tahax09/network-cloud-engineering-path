@@ -14,7 +14,7 @@ updated: 2026-12-26
 ## Building blocks
 | Block | One line | Do you need it? |
 |-------|----------|-----------------|
-| Containers | App and dependencies in one image | Almost always |
+| [[containers\|Containers]] | App and dependencies in one image | Almost always |
 | Declarative API | State the result, controllers keep it true | Always, with Kubernetes |
 | Immutable infrastructure | Replace, never patch in place | Yes |
 | Microservices | Small services deployed separately | When teams or scaling needs differ |

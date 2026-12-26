@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA10 — Exploring Containers
+First lesson of Module 3. Created the lesson with 6 rendered diagrams and a new concept page, concepts/containers.md. Lecture clarifications: a kernel is about 100 MB with drivers, not 4 GB; Linux containers need a Linux kernel and a matching CPU type; the runtime starts a container, but the process runs directly on the host's kernel.
+
 ## [2026-12-26] update | KCNA Module 2 practice questions
 Added the three practice questions from the course to certs/kcna.md. KCNA08: added k3s as the sandbox example (accepted 2020-08-19) and a note that a stage doesn't measure code quality.
 

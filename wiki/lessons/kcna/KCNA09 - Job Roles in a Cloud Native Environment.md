@@ -215,5 +215,5 @@ kubectl delete namespace cn-demo; rm result.txt    # clean up
 Google SRE book: [Service Level Objectives](https://sre.google/sre-book/service-level-objectives/), [Introduction](https://sre.google/sre-book/introduction/). Checked 2026-12-26.
 
 ## Linked Pages
-- [[KCNA08 - The Role of the CNCF]] · [[KCNA05 - Microservices]] · [[KCNA04 - Scalability]] · [[cloud-native]] · [[kcna]]
+- [[KCNA08 - The Role of the CNCF]] · [[KCNA10 - Exploring Containers]] · [[KCNA05 - Microservices]] · [[KCNA04 - Scalability]] · [[cloud-native]] · [[kcna]]
 - [[GCP58 - Lab - Configuring Google Cloud HA VPN]] · [[k3s-lab]]

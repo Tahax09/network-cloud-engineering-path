@@ -1,0 +1,62 @@
+---
+title: Containers
+type: concept
+tags: [containers, images, registry, container-runtime, namespaces, cgroups, docker, containerd]
+updated: 2026-12-26
+---
+
+# Containers
+
+**Definition:** a container is an isolated Linux process that brings its own files from an image and shares the host's kernel.
+
+## The parts
+| Part | Job | Examples |
+|------|-----|----------|
+| Image | Read-only package of app and libraries | `nginx:1.29` |
+| Registry | Stores images | Docker Hub, quay.io, ECR, Artifact Registry |
+| Runtime | Pulls images, starts containers | containerd, CRI-O |
+| Kernel | Does the isolation: namespaces and cgroups | Linux |
+
+```mermaid
+flowchart LR
+    P["A normal process<br/>on the host"] --> N["Namespaces<br/>limit what it can SEE"]
+    P --> G["Cgroups<br/>limit what it can USE"]
+    P --> F["Image<br/>gives it its own FILES"]
+    N --> C["= a container"]
+    G --> C
+    F --> C
+```
+
+## Container or VM
+| | VM | Container |
+|---|----|-----------|
+| Kernel | Own | Shared |
+| Isolation | Stronger | Weaker |
+| Size and start | Bigger, slower | Smaller, faster |
+
+## Commands
+| Goal | Docker | k3s node |
+|------|--------|----------|
+| Running containers | `docker ps` | `sudo k3s crictl ps` |
+| Local images | `docker images` | `sudo k3s crictl images` |
+| Logs | `docker logs <name>` | `kubectl logs <pod>` |
+| Shell inside | `docker exec -it <name> sh` | `kubectl exec -it <pod> -- sh` |
+
+## Common mix-ups
+- **Image ≠ container.** The image is the package, the container is the running copy.
+- **Linux namespace ≠ Kubernetes namespace.** The first isolates a process, the second groups objects in a cluster.
+- **A container isn't a small VM.** It stops when its main process stops.
+- **"Runs anywhere"** still means: a Linux kernel and the right CPU type.
+
+## Exit codes
+| Code | Usually means |
+|------|---------------|
+| 0 | Finished normally |
+| 126 | Command can't be run |
+| 127 | Command not found |
+| 137 | Killed, often because of the memory limit |
+
+## Lessons
+- [[KCNA10 - Exploring Containers]]
+
+**Related:** [[cloud-native]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[k3s-lab]] · [[kcna]]

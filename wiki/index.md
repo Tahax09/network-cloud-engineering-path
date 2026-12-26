@@ -129,6 +129,7 @@
 | [KCNA07](lessons/kcna/KCNA07%20-%20Standards%20in%20Cloud%20Native%20Computing.md) | Standards in Cloud Native Computing | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete |
 | [KCNA08](lessons/kcna/KCNA08%20-%20The%20Role%20of%20the%20CNCF.md) | The Role of the CNCF | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete |
 | [KCNA09](lessons/kcna/KCNA09%20-%20Job%20Roles%20in%20a%20Cloud%20Native%20Environment.md) | Job Roles in a Cloud Native Environment | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete |
+| [KCNA10](lessons/kcna/KCNA10%20-%20Exploring%20Containers.md) | Exploring Containers | Module 3 - Using Containers | 2026-12-26 | Complete |
 
 ## Concepts
 
@@ -155,6 +156,7 @@
 | [azure-scenario-framework](concepts/azure-scenario-framework.md) | 9-step method, decision tree, service-picking rules, Azure vs AWS differences, best practices, common mistakes | AZS01 |
 | [wireshark](concepts/wireshark.md) | Capture points (endpoint/SPAN/TAP/cloud), ring buffers, time formats, RTT vs server time, filters, tshark | WS00–WS10 |
 | [cloud-native](concepts/cloud-native.md) | CNCF definition, building blocks, declarative vs imperative, decoupling, GitOps, serverless, scaling, microservices, 12-factor, standards (OCI, CRI, CNI, CSI), CNCF stages, SLI/SLO/SLA, common mix-ups | KCNA01–KCNA09 |
+| [containers](concepts/containers.md) | Images, registries, runtimes, namespaces and cgroups, container vs VM, exit codes | KCNA10 |
 
 ## Certifications
 

@@ -16,7 +16,7 @@ Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/le
 ## Domains
 | Domain | Weight | Course modules | Lessons done |
 |--------|--------|----------------|--------------|
-| Kubernetes Fundamentals | 44% | 3, 4 | — |
+| Kubernetes Fundamentals | 44% | 3, 4 | KCNA10 |
 | Container Orchestration | 28% | 3, 4 | — |
 | Cloud Native Application Delivery | 16% | 5 | — |
 | Cloud Native Architecture | 12% | 2, 5 | KCNA01–KCNA09 |
@@ -43,10 +43,15 @@ Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/le
 | "Latency under 50 ms" is an example of what? | **SLO** (objective) | It's a target. The measured latency would be the SLI ([[KCNA09 - Job Roles in a Cloud Native Environment]]) |
 | Which organization standardizes containers? | **Open Container Initiative (OCI)** | The CNCF hosts cloud native projects; OCI writes the container standards ([[KCNA07 - Standards in Cloud Native Computing]]) |
 
-Module 2 lessons are complete. Next: the module quiz, then Module 3.
+Module 2 lessons are complete.
+
+### Module 3 - Using Containers
+| ID | Title | Status |
+|----|-------|--------|
+| [[KCNA10 - Exploring Containers]] | Images, registries, runtimes, containers vs VMs | ✅ Complete |
 
 ### Later modules
-3 Using Containers · 4 Using Kubernetes · 5 Running Applications in Cloud Native
+4 Using Kubernetes · 5 Running Applications in Cloud Native
 
 Module 1 (course intro and exam overviews) isn't in the wiki, by choice.
 
@@ -54,4 +59,4 @@ Module 1 (course intro and exam overviews) isn't in the wiki, by choice.
 *(none flagged yet)*
 
 ## Linked Pages
-- [[cloud-native]] · [[course-catalog]] · [[k3s-lab]]
+- [[cloud-native]] · [[containers]] · [[course-catalog]] · [[k3s-lab]]
