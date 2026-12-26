@@ -22,6 +22,18 @@ updated: 2026-12-26
 | Serverless | Provider runs the servers | For event-driven or spiky work |
 | Multi-tenancy | Teams share a platform safely | When clusters are shared |
 
+## Which one do I need?
+```mermaid
+flowchart TD
+    Q1{"Event-driven, or idle<br/>most of the time?"} -->|"yes"| SL["Serverless"]
+    Q1 -->|"no"| Q2{"Do parts need separate<br/>releases or scaling?"}
+    Q2 -->|"no"| MO["One container is fine<br/>(monolith)"]
+    Q2 -->|"yes"| MS["Microservices"]
+    MS --> Q3{"Need mTLS, retries or traffic<br/>splitting between services?"}
+    Q3 -->|"no"| SVC["Kubernetes Services"]
+    Q3 -->|"yes"| ME["Service mesh"]
+```
+
 ## Decoupling
 Keep anything site-specific out of the image: settings in a **ConfigMap**, passwords in a **Secret**, data in a **persistent volume**, other services by **DNS name**. Then one image runs everywhere.
 

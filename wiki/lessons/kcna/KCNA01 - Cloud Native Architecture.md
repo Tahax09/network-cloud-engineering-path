@@ -55,6 +55,55 @@ CNCF's own definition (v1.1) adds two more: **immutable infrastructure** (replac
 
 Kubernetes controllers compare desired and actual state **continuously**. Terraform is declarative too, but it only compares when you run `plan` or `apply`.
 
+**The reconciliation loop**, which never stops running:
+```mermaid
+flowchart LR
+    D["You declare:<br/>replicas: 3"] --> C{"Controller:<br/>actual = desired?"}
+    C -->|"yes"| W["Do nothing,<br/>keep watching"]
+    C -->|"no, only 2 running"| F["Start 1 pod"]
+    W --> C
+    F --> C
+```
+
+### Monolith vs microservices
+```mermaid
+flowchart TB
+    subgraph MONO["Monolith: one package, one release"]
+        direction LR
+        M["web + orders + payments"] --> MDB[("one database")]
+    end
+    subgraph MICRO["Microservices: separate releases and scaling"]
+        direction LR
+        W["web"] --> O["orders"]
+        W --> P["payments"]
+        O --> ODB[("orders DB")]
+        P --> PDB[("payments DB")]
+    end
+    MONO ~~~ MICRO
+```
+
+### Service vs service mesh
+```mermaid
+flowchart TB
+    subgraph S1["Kubernetes Service only"]
+        direction LR
+        A1["web"] -->|"plain traffic"| SV["Service:<br/>orders"]
+        SV --> B1["orders pod 1"]
+        SV --> B2["orders pod 2"]
+    end
+    subgraph S2["With a service mesh"]
+        direction LR
+        A2["web app"] --> X1["proxy"]
+        X1 <-->|"mTLS, retries, metrics"| X2["proxy"]
+        X2 --> B3["orders app"]
+        CP["mesh control plane"] -.->|"rules, certificates"| X1
+        CP -.-> X2
+    end
+    S1 ~~~ S2
+```
+
+This shows the common sidecar design, with one proxy beside each app. Some meshes run a shared proxy per node instead.
+
 ### Where the lecture is loose
 | Lecture says | More precisely |
 |--------------|----------------|
@@ -97,6 +146,17 @@ Kubernetes controllers compare desired and actual state **continuously**. Terraf
    - `kubectl get deployment web -o yaml --show-managed-fields`: which tool last set `replicas`?
    - Does a pipeline, Helm release, Argo CD or Flux apply this app from Git?
 3. **Fix:** change the source, either the YAML in Git or the autoscaler's `minReplicas`. A manual change lasts only until the next sync.
+
+**Flowchart:**
+```mermaid
+flowchart TD
+    S["Replicas went back to 2"] --> H{"kubectl get hpa:<br/>autoscaler on this app?"}
+    H -->|"yes"| H1["Raise minReplicas"]
+    H -->|"no"| M{"--show-managed-fields:<br/>who set replicas?"}
+    M -->|"Argo CD or Flux"| G["Change the YAML in Git"]
+    M -->|"Helm"| V["Change the values,<br/>then helm upgrade"]
+    M -->|"pipeline or kubectl"| P["Change the file<br/>that gets applied"]
+```
 
 **Lesson:** in a declarative system, fix the declaration, not the running object.
 

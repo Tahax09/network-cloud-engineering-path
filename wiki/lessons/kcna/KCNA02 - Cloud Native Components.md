@@ -33,6 +33,20 @@ The same image should run in dev, in production, in AWS or on your k3s lab. That
 | Where other services are | Hardcode pod IPs | Use the **Service DNS name** |
 | Files that must survive | Write inside the container | **Persistent volume** |
 
+**Same image, different settings per cluster:**
+```mermaid
+flowchart LR
+    IMG["One image<br/>app:1.2"] --> DEV & PROD
+    subgraph DEV["dev cluster"]
+        C1["ConfigMap<br/>DB_HOST=dev-db"] --> P1["app pod"]
+        S1["Secret<br/>dev password"] --> P1
+    end
+    subgraph PROD["production cluster"]
+        C2["ConfigMap<br/>DB_HOST=prod-db"] --> P2["app pod"]
+        S2["Secret<br/>prod password"] --> P2
+    end
+```
+
 ### The components
 | Component | Definition to remember |
 |-----------|------------------------|
@@ -42,6 +56,22 @@ The same image should run in dev, in production, in AWS or on your k3s lab. That
 | Microservices | A distributed app made of separate components, usually in containers |
 | Service mesh | Infrastructure layer for traffic between services |
 | Change management | Automated process for frequent, predictable changes |
+
+### Mutable vs immutable
+```mermaid
+flowchart TB
+    subgraph MUT["Mutable: patch in place"]
+        direction LR
+        A["Server v1"] -->|"SSH, edit"| B["v1 + fix A"] -->|"SSH, edit"| C["v1 + fix A + ???"]
+        C --> X["Every server is different,<br/>no clean rollback"]
+    end
+    subgraph IMM["Immutable: replace"]
+        direction LR
+        I["Image 1.1"] -->|"build new"| J["Image 1.2"] -->|"roll out"| K["New pods,<br/>old ones removed"]
+        K -.->|"problem? roll back"| I
+    end
+    MUT ~~~ IMM
+```
 
 ### DevOps and GitOps
 ```mermaid
@@ -107,6 +137,18 @@ flowchart LR
 docker buildx build --platform linux/amd64,linux/arm64 -t <registry>/app:1.2 --push .
 ```
 It also happens in reverse: an image built on an Apple Silicon Mac is ARM64 by default and fails on ordinary amd64 cloud nodes.
+
+**Flowchart for any pod that won't run:**
+```mermaid
+flowchart LR
+    S["Pod won't run"] --> T{"kubectl get pods:<br/>status?"}
+    T -->|"Pending"| N["describe pod: no node fits<br/>(CPU, memory, taints)"]
+    T -->|"ImagePullBackOff"| I["describe pod: wrong tag,<br/>no credentials, or no image<br/>for this CPU type"]
+    T -->|"CrashLoopBackOff"| L{"kubectl logs"}
+    L -->|"exec format error"| A["Wrong CPU type:<br/>build a multi-arch image"]
+    L -->|"config or connection error"| C["Check ConfigMap, Secret<br/>and Service name"]
+    L -->|"empty"| E["kubectl logs --previous"]
+```
 
 ---
 

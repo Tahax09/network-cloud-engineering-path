@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] update | KCNA01–KCNA02 diagrams and flowcharts
+Added 8 Mermaid diagrams, each rendered and checked: reconciliation loop, monolith vs microservices, Service vs mesh, replica-reset flowchart (KCNA01); decoupling, mutable vs immutable, pod-failure flowchart (KCNA02); "which one do I need" flowchart (cloud-native.md).
+
 ## [2026-12-26] ingest | KCNA02 — Cloud Native Components
 Created lessons/kcna/KCNA02; extended concepts/cloud-native.md with decoupling and GitOps. Lecture clarifications: "immutable" means replaced rather than modified (the lecture describes scalability); containers still depend on the host kernel and CPU type; GitOps pulls rather than pushes.
 
