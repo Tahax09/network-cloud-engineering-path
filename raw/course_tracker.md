@@ -129,6 +129,8 @@
 | KCNA05 | Microservices | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 | KCNA06 | The 12-Factor App | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 | KCNA07 | Standards in Cloud Native Computing | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
+| KCNA08 | The Role of the CNCF | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
+| KCNA09 | Job Roles in a Cloud Native Environment | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 
 ## AWS Cloud Practitioner
 

@@ -69,6 +69,12 @@ A checklist for cloud apps. The four that cause most trouble: **config** outside
 
 SMI (service mesh) was archived in 2023; **Gateway API** replaced it. Details: [[KCNA07 - Standards in Cloud Native Computing]].
 
+## CNCF in one minute
+Neutral home of Kubernetes, part of the Linux Foundation. Stages: **Sandbox** (experiment) → **Incubating** (growing) → **Graduated** (proven); **archived** means move away. The **TOC** votes on stages, and projects govern themselves. Details: [[KCNA08 - The Role of the CNCF]].
+
+## SLI, SLO, SLA in one minute
+**SLI** is what you measure, **SLO** is your target, **SLA** is a promise with consequences. The **error budget** is what the SLO allows to fail: 99.9% in 30 days is 43 minutes. Details: [[KCNA09 - Job Roles in a Cloud Native Environment]].
+
 ## See it in a cluster
 ```bash
 kubectl get deployment web -o jsonpath='{.spec.replicas} wanted, {.status.readyReplicas} ready{"\n"}'
@@ -88,5 +94,5 @@ kubectl apply -f web.yaml       # declare the desired state
 - **Containers ≠ microservices.** A monolith can run in a container.
 
 ## Linked Lessons
-- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]] · [[KCNA05 - Microservices]] · [[KCNA06 - The 12-Factor App]] · [[KCNA07 - Standards in Cloud Native Computing]]
+- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]] · [[KCNA05 - Microservices]] · [[KCNA06 - The 12-Factor App]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[KCNA08 - The Role of the CNCF]] · [[KCNA09 - Job Roles in a Cloud Native Environment]]
 - [[L03 - Network Virtualization & Cloud Technologies]] · [[L08 - Modern Networks]]

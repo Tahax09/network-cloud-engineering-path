@@ -246,6 +246,8 @@ Entry-level Kubernetes course (Pearson, Sander van Vugt), tied to the k3s lab.
 | [KCNA05](wiki/lessons/kcna/KCNA05%20-%20Microservices.md) | Microservices | Monolith vs microservices, service discovery, rolling updates, zero downtime, CI/CD per service |
 | [KCNA06](wiki/lessons/kcna/KCNA06%20-%20The%2012-Factor%20App.md) | The 12-Factor App | All 12 factors mapped to Kubernetes, config, stateless apps, build/release/run, logs |
 | [KCNA07](wiki/lessons/kcna/KCNA07%20-%20Standards%20in%20Cloud%20Native%20Computing.md) | Standards in Cloud Native Computing | OCI, CRI, CNI, CSI, how a pod starts, SMI replaced by Gateway API |
+| [KCNA08](wiki/lessons/kcna/KCNA08%20-%20The%20Role%20of%20the%20CNCF.md) | The Role of the CNCF | Sandbox, incubating, graduated, TOC, minimal viable governance, choosing a project |
+| [KCNA09](wiki/lessons/kcna/KCNA09%20-%20Job%20Roles%20in%20a%20Cloud%20Native%20Environment.md) | Job Roles in a Cloud Native Environment | Cloud native roles, DevOps vs SRE, SLI, SLO, SLA, error budgets |
 
 Progress: [wiki/certs/kcna.md](wiki/certs/kcna.md)
 

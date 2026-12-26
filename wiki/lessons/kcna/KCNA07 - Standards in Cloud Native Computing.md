@@ -204,5 +204,5 @@ docker buildx imagetools inspect nginx:1.29
 [OCI overview](https://opencontainers.org/about/overview/) · [CNCF archives SMI](https://www.cncf.io/blog/2023/10/03/cncf-archives-the-service-mesh-interface-smi-project/) · [Kubernetes CRI](https://kubernetes.io/docs/concepts/containers/cri/) · [Network plugins](https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/network-plugins/) · [Gateway API for service mesh](https://gateway-api.sigs.k8s.io/docs/mesh/). Checked 2026-12-26.
 
 ## Linked Pages
-- [[KCNA06 - The 12-Factor App]] · [[KCNA02 - Cloud Native Components]] · [[cloud-native]] · [[kcna]]
+- [[KCNA06 - The 12-Factor App]] · [[KCNA08 - The Role of the CNCF]] · [[KCNA02 - Cloud Native Components]] · [[cloud-native]] · [[kcna]]
 - [[osi-model]] · [[k3s-lab]]
