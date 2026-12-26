@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA03–KCNA04 — Serverless Computing, Scalability
+Created both lessons with 11 rendered diagrams; extended concepts/cloud-native.md. Checked against official docs: Knative graduated 2025-09-11, Lambda time limit now 30 minutes, in-place pod resize stable in v1.35, HPA scale to zero on by default from v1.37 (not for CPU). Lecture clarifications: FaaS is one type of serverless; CloudEvents covers event data only; vertical scaling isn't only for VMs.
+
 ## [2026-12-26] update | KCNA01–KCNA02 diagrams and flowcharts
 Added 8 Mermaid diagrams, each rendered and checked: reconciliation loop, monolith vs microservices, Service vs mesh, replica-reset flowchart (KCNA01); decoupling, mutable vs immutable, pod-failure flowchart (KCNA02); "which one do I need" flowchart (cloud-native.md).
 

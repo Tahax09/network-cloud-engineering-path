@@ -40,6 +40,19 @@ Keep anything site-specific out of the image: settings in a **ConfigMap**, passw
 ## DevOps vs GitOps
 DevOps is a way of working. GitOps is one deployment method: Git holds the desired state, and an agent (Argo CD, Flux) **pulls** it into the cluster and corrects drift.
 
+## Serverless in one minute
+The provider runs the servers; you pay for use. **FaaS** is one type. **Knative** brings it to Kubernetes, and **CloudEvents** gives events a common format. Trade-off: scaling to zero saves money but causes **cold starts**. Details: [[KCNA03 - Serverless Computing]].
+
+## Scaling in one minute
+| Need | Use |
+|------|-----|
+| More copies | HPA. Needs metrics-server and CPU **requests** |
+| Bigger copies | VPA, or resize by hand |
+| Scale on events, down to zero | KEDA |
+| More nodes | Cluster Autoscaler, Karpenter |
+
+HPA formula: pods × (current ÷ target), rounded up. Details: [[KCNA04 - Scalability]].
+
 ## See it in a cluster
 ```bash
 kubectl get deployment web -o jsonpath='{.spec.replicas} wanted, {.status.readyReplicas} ready{"\n"}'
@@ -52,10 +65,12 @@ kubectl apply -f web.yaml       # declare the desired state
 - **Cloud native ≠ public cloud.** Private and hybrid count too.
 - **Serverless ≠ no servers.** You just don't manage them.
 - **Service ≠ service mesh.** A Service gives a stable address and spreads connections. A mesh adds security, retries and visibility.
+- **Serverless ≠ FaaS.** FaaS is one type; serverless containers and databases count too.
+- **Scalable ≠ elastic.** Scalable can grow. Elastic grows and shrinks automatically.
 - **Immutable ≠ scalable.** Immutable means replaced, not modified. It makes scaling easier, but it isn't the same thing.
 - **Portable ≠ any CPU.** An amd64 image fails on an ARM64 node with `exec format error`. Build multi-arch images.
 - **Containers ≠ microservices.** A monolith can run in a container.
 
 ## Linked Lessons
-- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]]
+- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]]
 - [[L03 - Network Virtualization & Cloud Technologies]] · [[L08 - Modern Networks]]

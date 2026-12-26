@@ -207,5 +207,5 @@ kubectl delete namespace cn-demo      # clean up
 ---
 
 ## Linked Pages
-- [[KCNA01 - Cloud Native Architecture]] · [[cloud-native]] · [[kcna]]
+- [[KCNA01 - Cloud Native Architecture]] · [[KCNA03 - Serverless Computing]] · [[cloud-native]] · [[kcna]]
 - [[k3s-lab]]
