@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA12 — Container Runtimes
+Created the lesson with 7 rendered diagrams; extended concepts/containers.md. Corrected an error in the lecture: Podman doesn't use CRI-O, it starts containers through runc or crun directly (Podman's README lists CRI support as out of scope). Also clarified: runc doesn't handle images, CRI belongs to Kubernetes, Docker dates from 2013. The transcript writes Podman as "Popman" and CRI-O as "CRIO"; saved as pasted.
+
 ## [2026-12-26] ingest | KCNA11 — Understanding Namespaces and Cgroups
 Created the lesson with 7 rendered diagrams; extended concepts/containers.md. Corrected two errors in the lecture: containers do get their own network namespace by default, and the user namespace maps user IDs (it doesn't provide /etc/passwd). Also clarified chroot security, the time namespace and memory kills. Checked against the Linux manual, Kubernetes and Docker docs, and tested with Docker 29. The pasted transcript contained the text three times; saved once.
 

@@ -39,6 +39,22 @@ flowchart LR
 
 Details: [[KCNA11 - Understanding Namespaces and Cgroups]].
 
+## Runtimes: who talks to whom
+```mermaid
+flowchart LR
+    K["Kubernetes<br/>(kubelet)"] -->|"CRI"| C["containerd"]
+    K -->|"CRI"| O["CRI-O"]
+    D["Docker"] --> C
+    C -->|"OCI"| R["runc<br/>or crun"]
+    O -->|"OCI"| R
+    P["Podman"] -->|"OCI"| R
+    R --> X["Running<br/>container"]
+```
+- **Engine** (Docker, Podman) is for people. **High-level runtime** (containerd, CRI-O) manages. **Low-level runtime** (runc, crun) starts the process.
+- Podman doesn't use CRI-O. CRI-O is only for Kubernetes.
+
+Details: [[KCNA12 - Container Runtimes]].
+
 ## Container or VM
 | | VM | Container |
 |---|----|-----------|
@@ -71,5 +87,6 @@ Details: [[KCNA11 - Understanding Namespaces and Cgroups]].
 ## Lessons
 - [[KCNA10 - Exploring Containers]]
 - [[KCNA11 - Understanding Namespaces and Cgroups]]
+- [[KCNA12 - Container Runtimes]]
 
 **Related:** [[cloud-native]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[k3s-lab]] · [[kcna]]

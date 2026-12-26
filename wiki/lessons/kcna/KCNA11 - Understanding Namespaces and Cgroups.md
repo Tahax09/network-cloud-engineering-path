@@ -248,5 +248,5 @@ docker run --rm --memory 32m --memory-swap 32m alpine:3.22 sh -c 'x=a; while tru
 Linux manual: [namespaces](https://man7.org/linux/man-pages/man7/namespaces.7.html), [chroot](https://man7.org/linux/man-pages/man2/chroot.2.html), [time namespaces](https://man7.org/linux/man-pages/man7/time_namespaces.7.html), [cgroups](https://man7.org/linux/man-pages/man7/cgroups.7.html) · Kubernetes: [user namespaces](https://kubernetes.io/docs/concepts/workloads/pods/user-namespaces/), [resource limits](https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/) · [Docker networking](https://docs.docker.com/engine/network/) · [k3s requirements](https://docs.k3s.io/installation/requirements). Checked 2026-12-26. The default namespaces and both limits were also tested with Docker 29.
 
 ## Linked Pages
-- [[KCNA10 - Exploring Containers]] · [[containers]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[kcna]]
+- [[KCNA10 - Exploring Containers]] · [[KCNA12 - Container Runtimes]] · [[containers]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[kcna]]
 - [[L10 - Switching Technologies]] · [[k3s-lab]]
