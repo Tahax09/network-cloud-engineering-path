@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA07 — Standards in Cloud Native Computing
+Created the lesson with 5 rendered diagrams; extended concepts/cloud-native.md. Outdated in the lecture: SMI was archived by the CNCF in 2023 and its work moved to the Gateway API. Other clarifications: OCI was founded by Docker, CoreOS and others; the image spec defines the format, not the build. Pasted transcript contained the text twice plus the course menu; only the lecture text was saved.
+
 ## [2026-12-26] ingest | KCNA05–KCNA06 — Microservices, The 12-Factor App
 Created both lessons with 12 rendered diagrams; extended concepts/cloud-native.md. Compared the lecture with the original 12-factor text and Kubernetes docs. Lecture clarifications: factor 2 is about libraries, not probes; build and run have a release stage between them; Kubernetes keeps only short-lived log files on the node; zero downtime comes from rolling updates and readiness probes. Pasted transcripts contained the text four times; saved once.
 

@@ -245,6 +245,7 @@ Entry-level Kubernetes course (Pearson, Sander van Vugt), tied to the k3s lab.
 | [KCNA04](wiki/lessons/kcna/KCNA04%20-%20Scalability.md) | Scalability | Horizontal vs vertical, HPA formula, pods vs nodes, choosing an autoscaler |
 | [KCNA05](wiki/lessons/kcna/KCNA05%20-%20Microservices.md) | Microservices | Monolith vs microservices, service discovery, rolling updates, zero downtime, CI/CD per service |
 | [KCNA06](wiki/lessons/kcna/KCNA06%20-%20The%2012-Factor%20App.md) | The 12-Factor App | All 12 factors mapped to Kubernetes, config, stateless apps, build/release/run, logs |
+| [KCNA07](wiki/lessons/kcna/KCNA07%20-%20Standards%20in%20Cloud%20Native%20Computing.md) | Standards in Cloud Native Computing | OCI, CRI, CNI, CSI, how a pod starts, SMI replaced by Gateway API |
 
 Progress: [wiki/certs/kcna.md](wiki/certs/kcna.md)
 

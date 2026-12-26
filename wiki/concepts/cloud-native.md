@@ -59,6 +59,16 @@ Small services, each updated and scaled separately. They find each other by **Se
 ## 12-factor in one minute
 A checklist for cloud apps. The four that cause most trouble: **config** outside the code (3), **stateless** processes (6), **clean shutdown** (9), **logs** to standard output (11). Details: [[KCNA06 - The 12-Factor App]].
 
+## Standards in one minute
+| Standard | Covers | Example |
+|----------|--------|---------|
+| OCI | Image format, registries, running a container | Docker images, runc |
+| CRI | Kubernetes to container runtime | containerd |
+| CNI | Pod networking | Flannel, Cilium |
+| CSI | Storage | AWS EBS driver, Longhorn |
+
+SMI (service mesh) was archived in 2023; **Gateway API** replaced it. Details: [[KCNA07 - Standards in Cloud Native Computing]].
+
 ## See it in a cluster
 ```bash
 kubectl get deployment web -o jsonpath='{.spec.replicas} wanted, {.status.readyReplicas} ready{"\n"}'
@@ -78,5 +88,5 @@ kubectl apply -f web.yaml       # declare the desired state
 - **Containers ≠ microservices.** A monolith can run in a container.
 
 ## Linked Lessons
-- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]] · [[KCNA05 - Microservices]] · [[KCNA06 - The 12-Factor App]]
+- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]] · [[KCNA05 - Microservices]] · [[KCNA06 - The 12-Factor App]] · [[KCNA07 - Standards in Cloud Native Computing]]
 - [[L03 - Network Virtualization & Cloud Technologies]] · [[L08 - Modern Networks]]

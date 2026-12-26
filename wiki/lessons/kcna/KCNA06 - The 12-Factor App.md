@@ -227,5 +227,5 @@ kubectl delete namespace cn-demo                             # clean up
 [12factor.net](https://12factor.net/) · [Kubernetes logging](https://kubernetes.io/docs/concepts/cluster-administration/logging/) · [ConfigMaps](https://kubernetes.io/docs/concepts/configuration/configmap/). Checked 2026-12-26.
 
 ## Linked Pages
-- [[KCNA05 - Microservices]] · [[KCNA04 - Scalability]] · [[KCNA02 - Cloud Native Components]] · [[cloud-native]] · [[kcna]]
+- [[KCNA05 - Microservices]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[KCNA04 - Scalability]] · [[KCNA02 - Cloud Native Components]] · [[cloud-native]] · [[kcna]]
 - [[L04 - Ports, Protocols & Services]] · [[k3s-lab]]
