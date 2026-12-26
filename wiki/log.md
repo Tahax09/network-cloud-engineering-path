@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] update | KCNA Module 2 practice questions
+Added the three practice questions from the course to certs/kcna.md. KCNA08: added k3s as the sandbox example (accepted 2020-08-19) and a note that a stage doesn't measure code quality.
+
 ## [2026-12-26] ingest | KCNA08–KCNA09 — The Role of the CNCF, Job Roles in a Cloud Native Environment
 Created both lessons with 10 rendered diagrams; extended concepts/cloud-native.md. This completes the Module 2 lessons. Compared with the current CNCF rules: incubating needs 3 independent adopters (test use can be enough), no fixed 12-month sandbox removal, archiving possible at any stage, trademarks go to the Linux Foundation. SLI/SLO/SLA definitions checked against the Google SRE book. The transcript says "product" where the CNCF says "project"; saved as spoken.
 

@@ -36,6 +36,13 @@ Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/le
 | [[KCNA08 - The Role of the CNCF]] | Project stages, TOC, governance | ✅ Complete |
 | [[KCNA09 - Job Roles in a Cloud Native Environment]] | Roles, SRE, SLI, SLO, SLA, error budget | ✅ Complete |
 
+#### Practice questions from the course
+| Question | Answer | Why |
+|----------|--------|-----|
+| What is the first CNCF project stage? | **Sandbox** | Sandbox → Incubating → Graduated ([[KCNA08 - The Role of the CNCF]]) |
+| "Latency under 50 ms" is an example of what? | **SLO** (objective) | It's a target. The measured latency would be the SLI ([[KCNA09 - Job Roles in a Cloud Native Environment]]) |
+| Which organization standardizes containers? | **Open Container Initiative (OCI)** | The CNCF hosts cloud native projects; OCI writes the container standards ([[KCNA07 - Standards in Cloud Native Computing]]) |
+
 Module 2 lessons are complete. Next: the module quiz, then Module 3.
 
 ### Later modules

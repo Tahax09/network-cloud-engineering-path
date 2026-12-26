@@ -46,7 +46,7 @@ flowchart LR
 ```
 | Stage | What it tells you | Examples |
 |-------|-------------------|----------|
-| **Sandbox** | Early and experimental. Big changes are normal, and it may fail | [Full list](https://www.cncf.io/sandbox-projects/) |
+| **Sandbox** | Early and experimental. Big changes are normal, and it may fail | **k3s**, since August 2020 |
 | **Incubating** | Stable core, growing number of users | CNI, gRPC, Longhorn |
 | **Graduated** | Proven in production, clear governance, security checked | Kubernetes, Prometheus, Helm, containerd |
 | **Archived** | No longer supported or recommended | Service Mesh Interface |
@@ -54,6 +54,8 @@ flowchart LR
 **Kubernetes was the first to graduate**, in March 2018. On 26 December 2026 the CNCF list had 41 graduated, 37 incubating and about 160 sandbox projects.
 
 ### What the stage means for you
+A rule of thumb, not a CNCF rule. The stage describes the **project's** maturity in the CNCF process, not the quality of the code. k3s is a sandbox project, and many companies still run it in production.
+
 ```mermaid
 flowchart LR
     S["Sandbox"] --> I["Incubating"]
@@ -72,7 +74,7 @@ The CNCF sets **as few rules as possible**. A project needs a code of conduct, a
 | Lecture says | Rules today |
 |--------------|-------------|
 | Incubating projects are used in production by at least 3 companies | At least **3 independent adopters**. Test use can be enough here; **production** use is expected for graduation |
-| Sandbox projects can be removed every 12 months | The current rules have no fixed 12 months. A project can be reviewed and archived **at any time, at any stage** |
+| Sandbox projects can be removed every 12 months | Sandbox projects used to have a yearly review. The current rules have no fixed 12 months. A project can be reviewed and archived **at any time, at any stage** |
 | Sandbox projects show significant code maturity | They're described as **experimental**, with breaking changes expected |
 | Projects aren't CNCF property | The **community** runs them, but the **name and logo** are transferred to the Linux Foundation |
 
@@ -106,7 +108,7 @@ flowchart TB
     end
     L ~~~ X
 ```
-k3s itself is a CNCF project. Kibana and Elasticsearch aren't: they belong to the company Elastic.
+k3s itself is a CNCF **sandbox** project. Kibana and Elasticsearch aren't: they belong to the company Elastic.
 
 **Compared with networking:** the IETF writes internet standards (RFCs) and the IEEE writes Ethernet and Wi-Fi standards. The CNCF mostly looks after **software** instead of documents, although some projects, such as CNI and CloudEvents, are specifications ([[KCNA07 - Standards in Cloud Native Computing]]).
 
