@@ -249,6 +249,7 @@ Entry-level Kubernetes course (Pearson, Sander van Vugt), tied to the k3s lab.
 | [KCNA08](wiki/lessons/kcna/KCNA08%20-%20The%20Role%20of%20the%20CNCF.md) | The Role of the CNCF | Sandbox, incubating, graduated, TOC, minimal viable governance, choosing a project |
 | [KCNA09](wiki/lessons/kcna/KCNA09%20-%20Job%20Roles%20in%20a%20Cloud%20Native%20Environment.md) | Job Roles in a Cloud Native Environment | Cloud native roles, DevOps vs SRE, SLI, SLO, SLA, error budgets |
 | [KCNA10](wiki/lessons/kcna/KCNA10%20-%20Exploring%20Containers.md) | Exploring Containers | Images, registries, runtimes, containers vs VMs, namespaces and cgroups, exit codes |
+| [KCNA11](wiki/lessons/kcna/KCNA11%20-%20Understanding%20Namespaces%20and%20Cgroups.md) | Understanding Namespaces and Cgroups | The eight namespaces, pod networking, user namespaces, CPU throttling, OOMKilled |
 
 Progress: [wiki/certs/kcna.md](wiki/certs/kcna.md)
 

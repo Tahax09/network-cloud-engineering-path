@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA11 — Understanding Namespaces and Cgroups
+Created the lesson with 7 rendered diagrams; extended concepts/containers.md. Corrected two errors in the lecture: containers do get their own network namespace by default, and the user namespace maps user IDs (it doesn't provide /etc/passwd). Also clarified chroot security, the time namespace and memory kills. Checked against the Linux manual, Kubernetes and Docker docs, and tested with Docker 29. The pasted transcript contained the text three times; saved once.
+
 ## [2026-12-26] ingest | KCNA10 — Exploring Containers
 First lesson of Module 3. Created the lesson with 6 rendered diagrams and a new concept page, concepts/containers.md. Lecture clarifications: a kernel is about 100 MB with drivers, not 4 GB; Linux containers need a Linux kernel and a matching CPU type; the runtime starts a container, but the process runs directly on the host's kernel.
 

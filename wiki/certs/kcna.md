@@ -16,7 +16,7 @@ Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/le
 ## Domains
 | Domain | Weight | Course modules | Lessons done |
 |--------|--------|----------------|--------------|
-| Kubernetes Fundamentals | 44% | 3, 4 | KCNA10 |
+| Kubernetes Fundamentals | 44% | 3, 4 | KCNA10–KCNA11 |
 | Container Orchestration | 28% | 3, 4 | — |
 | Cloud Native Application Delivery | 16% | 5 | — |
 | Cloud Native Architecture | 12% | 2, 5 | KCNA01–KCNA09 |
@@ -49,6 +49,7 @@ Module 2 lessons are complete.
 | ID | Title | Status |
 |----|-------|--------|
 | [[KCNA10 - Exploring Containers]] | Images, registries, runtimes, containers vs VMs | ✅ Complete |
+| [[KCNA11 - Understanding Namespaces and Cgroups]] | What a container can see and use, limits, pod networking | ✅ Complete |
 
 ### Later modules
 4 Using Kubernetes · 5 Running Applications in Cloud Native

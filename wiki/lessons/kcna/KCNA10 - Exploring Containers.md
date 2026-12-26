@@ -229,5 +229,5 @@ kubectl delete namespace cn-demo                     # clean up
 [What is a container?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/) · [Docker Hub pull limits](https://docs.docker.com/docker-hub/usage/) · [Kubernetes images](https://kubernetes.io/docs/concepts/containers/images/) · [Exit codes](https://docs.docker.com/engine/containers/run/). Checked 2026-12-26.
 
 ## Linked Pages
-- [[containers]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[KCNA01 - Cloud Native Architecture]] · [[kcna]]
+- [[containers]] · [[KCNA11 - Understanding Namespaces and Cgroups]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[KCNA01 - Cloud Native Architecture]] · [[kcna]]
 - [[L03 - Network Virtualization & Cloud Technologies]] · [[k3s-lab]]

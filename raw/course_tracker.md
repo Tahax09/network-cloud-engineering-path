@@ -132,6 +132,7 @@
 | KCNA08 | The Role of the CNCF | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 | KCNA09 | Job Roles in a Cloud Native Environment | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 | KCNA10 | Exploring Containers | Module 3 - Using Containers | 2026-12-26 | Complete | Pending |
+| KCNA11 | Understanding Namespaces and Cgroups | Module 3 - Using Containers | 2026-12-26 | Complete | Pending |
 
 ## AWS Cloud Practitioner
 

@@ -27,6 +27,18 @@ flowchart LR
     F --> C
 ```
 
+## Namespaces and cgroups
+| Feature | Question | Main ones |
+|---------|----------|-----------|
+| Namespaces | What can it see? | pid (processes), net (network), mnt (files), uts (hostname), ipc, user, cgroup, time |
+| Cgroups | How much can it use? | CPU: slowed down at the limit. Memory: killed at the limit |
+
+- Every pod has its **own network namespace**, connected through a bridge or CNI plugin.
+- Containers **in one pod** share network, IPC and hostname, but not files or processes.
+- The **user** namespace is off by default, so root in a container is root on the host. Turn it on with `hostUsers: false`.
+
+Details: [[KCNA11 - Understanding Namespaces and Cgroups]].
+
 ## Container or VM
 | | VM | Container |
 |---|----|-----------|
@@ -58,5 +70,6 @@ flowchart LR
 
 ## Lessons
 - [[KCNA10 - Exploring Containers]]
+- [[KCNA11 - Understanding Namespaces and Cgroups]]
 
 **Related:** [[cloud-native]] · [[KCNA07 - Standards in Cloud Native Computing]] · [[k3s-lab]] · [[kcna]]
