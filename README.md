@@ -243,6 +243,8 @@ Entry-level Kubernetes course (Pearson, Sander van Vugt), tied to the k3s lab.
 | [KCNA02](wiki/lessons/kcna/KCNA02%20-%20Cloud%20Native%20Components.md) | Cloud Native Components | Decoupling, ConfigMaps and Secrets, immutable infrastructure, DevOps vs GitOps, ARM64 vs amd64 images |
 | [KCNA03](wiki/lessons/kcna/KCNA03%20-%20Serverless%20Computing.md) | Serverless Computing | FaaS, cold starts, Knative, CloudEvents, when serverless fits, private network access |
 | [KCNA04](wiki/lessons/kcna/KCNA04%20-%20Scalability.md) | Scalability | Horizontal vs vertical, HPA formula, pods vs nodes, choosing an autoscaler |
+| [KCNA05](wiki/lessons/kcna/KCNA05%20-%20Microservices.md) | Microservices | Monolith vs microservices, service discovery, rolling updates, zero downtime, CI/CD per service |
+| [KCNA06](wiki/lessons/kcna/KCNA06%20-%20The%2012-Factor%20App.md) | The 12-Factor App | All 12 factors mapped to Kubernetes, config, stateless apps, build/release/run, logs |
 
 Progress: [wiki/certs/kcna.md](wiki/certs/kcna.md)
 

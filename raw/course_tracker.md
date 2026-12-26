@@ -126,6 +126,8 @@
 | KCNA02 | Cloud Native Components | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 | KCNA03 | Serverless Computing | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 | KCNA04 | Scalability | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
+| KCNA05 | Microservices | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
+| KCNA06 | The 12-Factor App | Module 2 - Cloud Native Technologies and Solutions | 2026-12-26 | Complete | Pending |
 
 ## AWS Cloud Practitioner
 

@@ -53,6 +53,12 @@ The provider runs the servers; you pay for use. **FaaS** is one type. **Knative*
 
 HPA formula: pods × (current ÷ target), rounded up. Details: [[KCNA04 - Scalability]].
 
+## Microservices in one minute
+Small services, each updated and scaled separately. They find each other by **Service name through DNS**. Zero-downtime updates need several pods, a **readiness probe** and a clean shutdown. The cost: calls cross the network, so they can be slow or fail. Details: [[KCNA05 - Microservices]].
+
+## 12-factor in one minute
+A checklist for cloud apps. The four that cause most trouble: **config** outside the code (3), **stateless** processes (6), **clean shutdown** (9), **logs** to standard output (11). Details: [[KCNA06 - The 12-Factor App]].
+
 ## See it in a cluster
 ```bash
 kubectl get deployment web -o jsonpath='{.spec.replicas} wanted, {.status.readyReplicas} ready{"\n"}'
@@ -72,5 +78,5 @@ kubectl apply -f web.yaml       # declare the desired state
 - **Containers ≠ microservices.** A monolith can run in a container.
 
 ## Linked Lessons
-- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]]
+- [[KCNA01 - Cloud Native Architecture]] · [[KCNA02 - Cloud Native Components]] · [[KCNA03 - Serverless Computing]] · [[KCNA04 - Scalability]] · [[KCNA05 - Microservices]] · [[KCNA06 - The 12-Factor App]]
 - [[L03 - Network Virtualization & Cloud Technologies]] · [[L08 - Modern Networks]]

@@ -19,7 +19,7 @@ Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/le
 | Kubernetes Fundamentals | 44% | 3, 4 | — |
 | Container Orchestration | 28% | 3, 4 | — |
 | Cloud Native Application Delivery | 16% | 5 | — |
-| Cloud Native Architecture | 12% | 2, 5 | KCNA01–KCNA04 |
+| Cloud Native Architecture | 12% | 2, 5 | KCNA01–KCNA06 |
 
 ## Lessons
 
@@ -30,8 +30,10 @@ Course: [Coursera via Recoded](https://www.coursera.org/organizations/recoded/le
 | [[KCNA02 - Cloud Native Components]] | Decoupling, immutability, DevOps and GitOps | ✅ Complete |
 | [[KCNA03 - Serverless Computing]] | FaaS, Knative, CloudEvents, cold starts | ✅ Complete |
 | [[KCNA04 - Scalability]] | Horizontal and vertical, HPA, node autoscaling | ✅ Complete |
+| [[KCNA05 - Microservices]] | Monolith vs microservices, rolling updates, CI/CD | ✅ Complete |
+| [[KCNA06 - The 12-Factor App]] | The 12 factors and their Kubernetes equivalents | ✅ Complete |
 
-Next in this module: Microservices, The 12-Factor App, Standards, The Role of the CNCF, Job Roles, then the quiz.
+Next in this module: Standards, The Role of the CNCF, Job Roles, then the quiz.
 
 ### Later modules
 3 Using Containers · 4 Using Kubernetes · 5 Running Applications in Cloud Native

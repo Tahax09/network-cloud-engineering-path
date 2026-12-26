@@ -2,6 +2,9 @@
 
 <!-- Format: ## [YYYY-MM-DD] action | description -->
 
+## [2026-12-26] ingest | KCNA05–KCNA06 — Microservices, The 12-Factor App
+Created both lessons with 12 rendered diagrams; extended concepts/cloud-native.md. Compared the lecture with the original 12-factor text and Kubernetes docs. Lecture clarifications: factor 2 is about libraries, not probes; build and run have a release stage between them; Kubernetes keeps only short-lived log files on the node; zero downtime comes from rolling updates and readiness probes. Pasted transcripts contained the text four times; saved once.
+
 ## [2026-12-26] ingest | KCNA03–KCNA04 — Serverless Computing, Scalability
 Created both lessons with 11 rendered diagrams; extended concepts/cloud-native.md. Checked against official docs: Knative graduated 2025-09-11, Lambda time limit now 30 minutes, in-place pod resize stable in v1.35, HPA scale to zero on by default from v1.37 (not for CPU). Lecture clarifications: FaaS is one type of serverless; CloudEvents covers event data only; vertical scaling isn't only for VMs.
 

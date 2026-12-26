@@ -229,5 +229,5 @@ The tiny `10m` request is deliberate: it makes the target easy to pass.
 **Newer than the course:** from v1.37 an HPA can go to **zero** by default, but only with object or external metrics. CPU can't be measured when no pods exist.
 
 ## Linked Pages
-- [[KCNA03 - Serverless Computing]] · [[KCNA01 - Cloud Native Architecture]] · [[cloud-native]] · [[kcna]]
+- [[KCNA03 - Serverless Computing]] · [[KCNA05 - Microservices]] · [[KCNA01 - Cloud Native Architecture]] · [[cloud-native]] · [[kcna]]
 - [[cloud-fundamentals]] · [[k3s-lab]]
